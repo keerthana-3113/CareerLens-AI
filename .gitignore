@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# User data (passwords — never commit this)
+data/users.json
+
+# Streamlit
+.streamlit/credentials.toml
+
+# Generated output
+*.pdf
+streamlit_out*.txt
+streamlit_err*.txt
+test_report.pdf
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db

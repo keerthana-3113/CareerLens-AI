@@ -1,0 +1,43 @@
+Priya Sharma
+Computer Science Student
+priya.sharma@university.edu | (555) 100-2000
+GitHub: github.com/priya | LinkedIn: linkedin.com/in/priya
+
+OBJECTIVE
+Final-year B.Tech student seeking a software engineering role. Strong foundation in Python, data structures, and web development.
+
+EDUCATION
+Bachelor of Technology, Computer Science
+ABC University, Hyderabad  |  2019 – 2023
+GPA: 8.6 / 10.0
+Relevant Coursework: Data Structures, Algorithms, Machine Learning, Database Systems, Operating Systems
+
+INTERNSHIP
+Software Development Intern | XYZ Technologies, Hyderabad
+May 2022 – July 2022  (3 months)
+- Developed REST APIs using Python and Flask for internal dashboard
+- Wrote unit tests using pytest; improved test coverage by 25%
+- Collaborated with senior developers via Git and Jira
+
+PROJECTS
+E-Commerce Website | Personal Project  (2021 – 2022)
+- Built a full-stack web app using React (frontend) and Node.js (backend)
+- Integrated SQL database for product and order management
+
+Sentiment Analysis Tool | Academic Project  (2022)
+- Implemented NLP pipeline using scikit-learn and pandas
+- Achieved 87% accuracy on IMDB review dataset
+
+SKILLS
+Programming: Python, JavaScript, SQL, HTML, CSS
+Frameworks: React, Node.js, Flask, scikit-learn, pandas, NumPy
+Tools: Git, GitHub, Jira, VS Code, Jupyter Notebook
+Databases: MySQL, SQLite
+
+CERTIFICATIONS
+AWS Cloud Practitioner Essentials (2022)
+Google Data Analytics Certificate (2023)
+
+ACHIEVEMENTS
+Smart India Hackathon 2022 — Finalist
+Best Project Award, ABC University (2022)

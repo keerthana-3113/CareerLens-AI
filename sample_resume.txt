@@ -1,0 +1,61 @@
+SARAH JOHNSON
+Data Scientist | sarah.johnson@email.com | (555) 123-4567
+LinkedIn: linkedin.com/in/sarahjohnson | Portfolio: github.com/sarahjohnson
+
+SUMMARY
+Results-driven Data Scientist with 4+ years of experience building machine learning models, performing statistical analysis, and deriving actionable insights from complex datasets. Proficient in Python, SQL, and cloud platforms. Passionate about leveraging AI to solve real-world business problems.
+
+TECHNICAL SKILLS
+• Languages: Python, SQL, R, JavaScript
+• ML/AI: TensorFlow, PyTorch, scikit-learn, Keras, XGBoost, LightGBM
+• Data Tools: Pandas, NumPy, Matplotlib, Seaborn, Plotly, Jupyter Notebook, Tableau
+• Cloud & DevOps: AWS (S3, EC2, Lambda, SageMaker), Docker, Git, CI/CD, MLOps
+• Databases: PostgreSQL, MySQL, MongoDB, Snowflake
+• Other: REST API, FastAPI, Flask, Airflow, Statistical Modeling, Data Visualization, A/B Testing
+
+PROFESSIONAL EXPERIENCE
+
+Senior Data Scientist | TechCorp Solutions | Jan 2022 – Present
+• Built predictive models using scikit-learn and TensorFlow to forecast customer churn, reducing churn rate by 18%
+• Deployed ML models to production on AWS using Docker containers and Lambda functions
+• Designed and executed A/B tests to optimize recommendation algorithms, increasing user engagement by 25%
+• Collaborated with cross-functional teams to translate business requirements into data-driven solutions
+• Mentored junior data scientists on best practices for feature engineering and model evaluation
+
+Data Scientist | DataWorks Inc. | Jun 2020 – Dec 2021
+• Analyzed large datasets using SQL and Python to identify trends and patterns in customer behavior
+• Developed classification models with 92% accuracy using ensemble methods (Random Forest, XGBoost)
+• Created interactive dashboards in Tableau to visualize key performance metrics for stakeholders
+• Automated data pipelines using Apache Airflow, reducing manual processing time by 40%
+• Performed exploratory data analysis (EDA) and feature engineering to improve model performance
+
+Junior Data Analyst | Analytics Hub | Sep 2019 – May 2020
+• Cleaned and preprocessed raw data using Pandas and NumPy
+• Conducted statistical analyses to support business decision-making
+• Generated reports and visualizations for monthly performance reviews
+• Assisted in building initial prototypes for ML models using scikit-learn
+
+EDUCATION
+
+Master of Science in Data Science
+University of California, Berkeley | Graduated May 2019
+Relevant Coursework: Machine Learning, Deep Learning, Statistical Methods, Big Data Analytics
+
+Bachelor of Science in Computer Science
+University of Texas at Austin | Graduated May 2017
+Graduated with Honors | GPA: 3.8/4.0
+
+PROJECTS
+
+• Sentiment Analysis NLP System: Built an NLP model using BERT and transformers to classify customer reviews with 94% accuracy
+• Real-Time Fraud Detection: Developed anomaly detection system using Isolation Forest and deployed on AWS with 10ms latency
+• Image Classification App: Created a CNN-based image classifier using TensorFlow for 50+ object categories
+
+CERTIFICATIONS
+• AWS Certified Machine Learning – Specialty (2023)
+• TensorFlow Developer Certificate (2022)
+• Google Data Analytics Professional Certificate (2020)
+
+PUBLICATIONS & TALKS
+• "Scaling Machine Learning Pipelines with MLOps" – ML Conference 2023 (Speaker)
+• "Feature Engineering Strategies for Time-Series Data" – Medium (Author, 2022)

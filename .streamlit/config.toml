@@ -1,0 +1,19 @@
+[server]
+port = 8501
+address = "localhost"
+headless = true
+# Allow large resumes (up to 50 MB)
+maxUploadSize = 50
+
+[browser]
+# Prevent Streamlit from opening a browser tab automatically on headless servers;
+# on a local machine this is fine either way.
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#1a56db"
+backgroundColor = "#f8fafc"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#111827"
+font = "sans serif"

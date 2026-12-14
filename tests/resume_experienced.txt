@@ -1,0 +1,55 @@
+Alex Chen
+alex.chen@email.com | (415) 555-7890
+San Francisco, CA | LinkedIn: linkedin.com/in/alexchen | GitHub: github.com/alexchen
+
+SUMMARY
+Senior Software Engineer with 8+ years of experience building distributed systems, cloud-native applications, and ML pipelines. Led teams of 4-8 engineers across three organisations. Expert in Python, Go, Kubernetes, and AWS.
+
+PROFESSIONAL EXPERIENCE
+
+Staff Engineer | CloudScale Inc., San Francisco
+March 2021 – Present
+- Architected and led migration of monolith to microservices (Kubernetes, Docker, Istio)
+- Reduced infrastructure cost by $600K/year through auto-scaling and spot instance optimisation
+- Mentored 6 junior and mid-level engineers; ran bi-weekly architecture reviews
+- Tech: Python, Go, Kubernetes, AWS (EKS, RDS, S3, Lambda), Terraform, Prometheus, Grafana
+
+Senior Software Engineer | DataBridge Corp., Seattle
+July 2018 – February 2021
+- Built real-time data pipeline processing 500K events/sec using Apache Kafka and Spark
+- Designed REST and gRPC APIs serving 50M+ requests/day; 99.95% uptime SLA
+- Implemented CI/CD pipeline with GitHub Actions; cut release cycle from 2 weeks to 2 days
+- Tech: Python, Java, Kafka, Spark, PostgreSQL, Redis, Docker, AWS
+
+Software Engineer | FinTech Startup, New York
+August 2016 – June 2018
+- Developed transaction processing backend in Python (Django, Celery, PostgreSQL)
+- Integrated payment gateway APIs (Stripe, Plaid); handled PCI-DSS compliance
+- Built internal analytics dashboard using React, D3.js, and Flask
+- Tech: Python, Django, React, PostgreSQL, Redis, AWS EC2/S3, Git
+
+Junior Software Engineer | Accenture, Bangalore
+June 2015 – July 2016
+- Maintained and extended Java EE enterprise application for banking client
+- Wrote integration tests; improved code coverage from 42% to 78%
+- Tech: Java, SQL, Spring MVC, Oracle DB, Jenkins
+
+EDUCATION
+Master of Science, Computer Science
+Stanford University  |  2013 – 2015
+
+Bachelor of Engineering, Information Technology
+VIT University  |  2009 – 2013
+
+SKILLS
+Languages: Python, Go, Java, JavaScript, SQL, Bash
+Frameworks: Django, Flask, FastAPI, React, Kafka, Spark
+Cloud: AWS (EKS, Lambda, RDS, S3, CloudFormation), GCP, Terraform, Kubernetes, Docker
+Databases: PostgreSQL, Redis, MongoDB, MySQL, Oracle
+Monitoring: Prometheus, Grafana, Datadog, ELK Stack
+Process: Agile, CI/CD, Code Review, Mentoring, System Design
+
+CERTIFICATIONS
+AWS Certified Solutions Architect – Professional (2022)
+Certified Kubernetes Administrator (CKA) – 2021
+Google Cloud Professional Data Engineer (2020)

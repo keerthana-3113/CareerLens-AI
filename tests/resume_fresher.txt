@@ -1,0 +1,42 @@
+Rahul Mehta
+rahul.mehta@gmail.com | +91-9876543210
+LinkedIn: linkedin.com/in/rahulmehta | GitHub: github.com/rahulmehta
+
+SUMMARY
+Recent B.Sc. Computer Science graduate (2024) looking for entry-level software developer or data analyst positions. Completed two internships and multiple independent projects during studies.
+
+EDUCATION
+Bachelor of Science, Computer Science
+Delhi University  |  2021 – 2024
+
+INTERNSHIPS
+Data Analyst Intern | Analytics Solutions Pvt. Ltd., Delhi
+January 2024 – March 2024  (3 months)
+- Analyzed sales datasets using Python (pandas, matplotlib) and Excel
+- Built automated weekly reports; reduced manual reporting time by 40%
+- Wrote SQL queries to extract and transform data from PostgreSQL
+
+Backend Developer Intern | StartupHub, Bangalore
+June 2023 – August 2023  (3 months)
+- Developed RESTful APIs using Django and Python
+- Integrated third-party APIs; wrote documentation for 15 endpoints
+- Used Docker for local development environment setup
+
+PROJECTS
+Expense Tracker App  (2023)
+- Built a web application using React and Flask with SQLite backend
+- Deployed on GitHub Pages with CI/CD via GitHub Actions
+
+Stock Price Predictor  (2022)
+- Machine learning model using scikit-learn (Linear Regression, Random Forest)
+- Visualised predictions with matplotlib; achieved RMSE of 2.3
+
+TECHNICAL SKILLS
+Languages: Python, JavaScript, SQL
+Frameworks: Django, Flask, React, pandas, NumPy, scikit-learn
+Tools: Git, Docker, GitHub Actions, Jupyter, VS Code, Postman
+Databases: PostgreSQL, MySQL, SQLite
+
+CERTIFICATIONS
+Python for Everybody — Coursera (2022)
+IBM Data Science Professional Certificate (2023)
